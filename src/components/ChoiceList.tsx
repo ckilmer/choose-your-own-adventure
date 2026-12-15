@@ -1,8 +1,8 @@
-import type { Choice } from '../book/pages';
+import type { Choice } from '../stories/types';
 
 type Props = {
   choices: Choice[];
-  onChoose: (target: number) => void;
+  onChoose: (choice: Choice) => void;
 };
 
 export function ChoiceList({ choices, onChoose }: Props) {
@@ -13,7 +13,7 @@ export function ChoiceList({ choices, onChoose }: Props) {
           <button
             type="button"
             className="choice-row"
-            onClick={() => onChoose(choice.target)}
+            onClick={() => onChoose(choice)}
           >
             <span className="choice-label">{choice.label}</span>
             <span className="choice-turn">turn to page {choice.target}.</span>

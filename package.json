@@ -8,7 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "validate": "node src/book/validate.ts"
+    "validate": "node src/stories/validate.ts"
   },
   "dependencies": {
     "react": "^18.3.1",

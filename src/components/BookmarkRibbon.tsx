@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { PageId } from '../book/pages';
+import type { PageId } from '../stories/types';
 
 type Props = {
   history: PageId[];
@@ -9,8 +9,6 @@ type Props = {
 export function BookmarkRibbon({ history, onJump }: Props) {
   const [open, setOpen] = useState(false);
 
-  if (history.length === 0) return null;
-
   const previousPages = [...history].reverse();
 
   return (
@@ -18,7 +16,7 @@ export function BookmarkRibbon({ history, onJump }: Props) {
       <button
         type="button"
         className="ribbon-button"
-        aria-label="Open bookmark to revisit a previous page"
+        aria-label="Open bookmark to return to the cover or a previous page"
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
       >
@@ -34,8 +32,20 @@ export function BookmarkRibbon({ history, onJump }: Props) {
             onClick={(event) => event.stopPropagation()}
           >
             <p className="ribbon-title">Your bookmark</p>
-            <p className="ribbon-hint">Jump back to a page you already turned past.</p>
+            <p className="ribbon-hint">Jump back to the cover or a page you already turned past.</p>
             <ul className="ribbon-list">
+              <li>
+                <button
+                  type="button"
+                  className="ribbon-page"
+                  onClick={() => {
+                    onJump(0);
+                    setOpen(false);
+                  }}
+                >
+                  Cover
+                </button>
+              </li>
               {previousPages.map((pageId, index) => (
                 <li key={`${pageId}-${index}`}>
                   <button

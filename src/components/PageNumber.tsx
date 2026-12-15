@@ -1,4 +1,4 @@
-import type { PageId } from '../book/pages';
+import type { PageId } from '../stories/types';
 
 type Props = {
   pageId: PageId;
