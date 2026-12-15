@@ -367,8 +367,16 @@ export const book: Book = {
     body: `The map folds itself into a little arrow. One last fork in the road, and then the ink goes quiet. Which way does your heart pull?`,
     choices: [
       { label: 'If you follow the woodsmoke curling up from the trees,', target: 108 },
-      { label: 'If you follow the sound of waves folding over each other,', target: 112 },
-      { label: 'If you take the street that glows and hums with music,', target: 116 },
+      {
+        label: 'If you follow the sound of waves folding over each other,',
+        target: 112,
+        condition: { key: 'temperature', value: ['Hot', 'Warm'] },
+      },
+      {
+        label: 'If you take the street that glows and hums with music,',
+        target: 116,
+        condition: { key: 'temperature', value: ['Warm', 'Crisp', 'Snow'] },
+      },
       { label: 'If you point at the horizon and say "that way,"', target: 120 },
     ],
   },
@@ -395,7 +403,7 @@ export const book: Book = {
     id: 108,
     isEnding: true,
     destination: 'Mountain Cabin',
-    image: 'destinations/mountain-cabin.svg',
+    image: 'destinations/moutains.jpg',
     epilogueTarget: 130,
     body: `The trees open onto a cabin with a crooked chimney and a porch swing that is still swaying. Someone has left the kettle on, and there is a blanket with your name on it.
 
@@ -408,7 +416,7 @@ export const book: Book = {
     id: 112,
     isEnding: true,
     destination: 'Beach Resort',
-    image: 'destinations/beach-resort.svg',
+    image: 'destinations/beach.jpg',
     epilogueTarget: 130,
     body: `The boardwalk gives way to pale sand and water that looks like a postcard someone dropped. An umbrella is waiting, and nobody is going to ask you to do anything.
 
@@ -421,7 +429,7 @@ export const book: Book = {
     id: 116,
     isEnding: true,
     destination: 'Big City',
-    image: 'destinations/big-city.svg',
+    image: 'destinations/city.jpg',
     epilogueTarget: 130,
     body: `The street spills out into a whirl of lights, music, and tiny tables with candles. You order something you cannot pronounce, and it is the best decision of the trip.
 
@@ -434,7 +442,7 @@ export const book: Book = {
     id: 120,
     isEnding: true,
     destination: 'Road Trip',
-    image: 'destinations/road-trip.svg',
+    image: 'destinations/road-trip.jpg',
     epilogueTarget: 130,
     body: `The road unspools ahead of you, dotted with diners and roadside signs. You have the playlist on and nowhere to be, and the horizon keeps saying "one more mile."
 
@@ -467,7 +475,7 @@ export const vacationStory: Story = {
     // setting this to its filename (e.g. 'cover.jpg').
     // Best results: portrait ~5:6 (e.g. 1000x1200), subject centered — the
     // image is cropped to fit the arched frame. You can also paste a full URL.
-    image: 'cover-illustration.svg',
+    image: 'vacation-cover.jpg',
   },
   book,
   endingKicker: 'The End?',

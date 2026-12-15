@@ -1,0 +1,125 @@
+flowchart TD
+  P1["1 · Opening"]
+  P7["7 · Season"]
+  P12["12 · Season (alias → 7)"]
+  P19["19 · Temperature (Warm season)"]
+  P24["24 · Temperature (Crisp season)"]
+  P31["31 · Temperature (Cold season)"]
+  P40["40 · Hannah coming?"]
+  P45["45 · Hannah coming? (alias → 40)"]
+  P52["52 · Hannah coming? (alias → 40)"]
+  P61["61 · Trip length"]
+  P66["66 · Trip length (alias → 61)"]
+  P64["64 · Budget vibe"]
+  P68["68 · Budget vibe (alias → 64)"]
+  P70["70 · Budget vibe (alias → 64)"]
+  P74["74 · Pace"]
+  P80["80 · Pace (alias → 74)"]
+  P82["82 · Pace (alias → 74)"]
+  P83["83 · One perfect moment"]
+  P86["86 · One perfect moment (alias → 83)"]
+  P92["92 · One perfect moment (alias → 83)"]
+  P73["73 · Transport"]
+  P76["76 · Transport (alias → 73)"]
+  P78["78 · Transport (alias → 73)"]
+  P84["84 · Transport (alias → 73)"]
+  P88["88 · Must-bring item"]
+  P89["89 · Must-bring item (alias → 88)"]
+  P90["90 · Must-bring item (alias → 88)"]
+  P91["91 · Final fork"]
+  P94["94 · Final fork (alias → 91)"]
+  P97["97 · Final fork (alias → 91)"]
+  P101["101 · Final fork (alias → 91)"]
+  P108["108 · End: Mountain Cabin"]
+  P112["112 · End: Beach Resort"]
+  P116["116 · End: Big City"]
+  P120["120 · End: Road Trip"]
+  P130["130 · Epilogue"]
+
+  %% Opening → Season
+  P1 --> P7
+  P1 --> P12
+
+  %% Aliases
+  P12 -.->|alias of| P7
+  P45 -.->|alias of| P40
+  P52 -.->|alias of| P40
+  P66 -.->|alias of| P61
+  P68 -.->|alias of| P64
+  P70 -.->|alias of| P64
+  P80 -.->|alias of| P74
+  P82 -.->|alias of| P74
+  P86 -.->|alias of| P83
+  P92 -.->|alias of| P83
+  P76 -.->|alias of| P73
+  P78 -.->|alias of| P73
+  P84 -.->|alias of| P73
+  P89 -.->|alias of| P88
+  P90 -.->|alias of| P88
+  P94 -.->|alias of| P91
+  P97 -.->|alias of| P91
+  P101 -.->|alias of| P91
+
+  %% Season → Temperature
+  P7 -->|Warm| P19
+  P7 -->|Crisp| P24
+  P7 -->|Cold| P31
+
+  %% Temperature → Hannah
+  P19 -->|Hot| P40
+  P19 -->|Warm| P45
+  P24 -->|Warm| P45
+  P24 -->|Crisp| P52
+  P31 -->|Crisp| P52
+  P31 -->|Snow| P40
+
+  %% Hannah → Trip length
+  P40 -->|Yes| P61
+  P40 -->|No| P66
+
+  %% Trip length → Budget
+  P61 -->|Long weekend| P64
+  P61 -->|Full week| P68
+  P61 -->|Two-week epic, if season = Warm| P70
+
+  %% Budget → Pace
+  P64 -->|Cozy| P74
+  P64 -->|Splurge| P80
+  P64 -->|Eat well regardless| P82
+
+  %% Pace → One perfect moment
+  P74 -->|Packed| P83
+  P74 -->|Slow| P86
+  P74 -->|Mix| P92
+
+  %% One perfect moment → Transport
+  P83 -->|Sunset| P73
+  P83 -->|Meal| P76
+  P83 -->|View| P78
+  P83 -->|Morning with nowhere to be| P84
+
+  %% Transport → Must-bring
+  P73 -->|Driving| P88
+  P73 -->|Flying| P89
+  P73 -->|Train| P90
+
+  %% Must-bring → Final fork
+  P88 -->|Camera| P91
+  P88 -->|Headphones| P94
+  P88 -->|Fancy snacks| P97
+  P88 -->|Hannah's toy| P101
+
+  %% Final fork → Endings
+  P91 -->|Woodsmoke| P108
+  P91 -->|Waves · only if temperature = Hot or Warm| P112
+  P91 -->|City lights · hidden if temperature = Hot| P116
+  P91 -->|Horizon| P120
+
+  %% Endings → Epilogue
+  P108 --> P130
+  P112 --> P130
+  P116 --> P130
+  P120 --> P130
+
+  classDef alias fill:#f6efe1,stroke:#b3261e,stroke-dasharray:4 4;
+  class P12,P45,P52,P66,P68,P70,P80,P82,P86,P92,P76,P78,P84,P89,P90,P94,P97,P101 alias;
