@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A sunny beach with waves and an umbrella">
+  <rect width="800" height="500" fill="#F4ECD8"/>
+  <circle cx="640" cy="120" r="58" fill="#C05621"/>
+  <path d="M0 300 Q200 270 400 300 T800 295 L800 500 L0 500 Z" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="5"/>
+  <path d="M0 330 Q170 300 340 332 T680 330 T800 325" fill="none" stroke="#1A1A1A" stroke-width="4"/>
+  <path d="M0 370 Q200 340 400 372 T800 365" fill="none" stroke="#C05621" stroke-width="4"/>
+  <path d="M0 410 Q180 385 360 412 T800 405" fill="none" stroke="#1A1A1A" stroke-width="3"/>
+  <path d="M250 380 L250 240" stroke="#1A1A1A" stroke-width="5"/>
+  <path d="M250 240 Q180 255 155 315 Q205 290 250 300 Q295 290 345 315 Q320 255 250 240 Z" fill="#C05621" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M220 352 h62 l-8 28 h-46 Z" fill="#1A1A1A"/>
+  <path d="M420 445 l30 -55 l30 55 Z" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M480 350 q18 -22 36 0 q-18 -14 -36 0 M540 300 q14 -18 28 0 q-14 -12 -28 0" fill="none" stroke="#1A1A1A" stroke-width="3"/>
+</svg>

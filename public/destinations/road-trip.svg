@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A car on an open highway through hills">
+  <rect width="800" height="500" fill="#F4ECD8"/>
+  <circle cx="150" cy="110" r="48" fill="none" stroke="#C05621" stroke-width="4"/>
+  <path d="M0 310 L140 230 L270 300 L430 210 L600 305 L730 250 L800 290 L800 500 L0 500 Z" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M290 500 L370 310 L430 310 L510 500 Z" fill="#1A1A1A"/>
+  <path d="M398 500 L402 310 L410 310 L414 500 Z" fill="#F4ECD8"/>
+  <path d="M352 420 h96 M334 466 h132" stroke="#F4ECD8" stroke-width="5"/>
+  <g transform="translate(500 350)">
+    <path d="M0 60 L14 26 L58 18 L86 0 L150 0 L176 22 L202 30 L210 60 Z" fill="#C05621" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="92" y="8" width="52" height="26" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="4"/>
+    <circle cx="48" cy="64" r="18" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="5"/>
+    <circle cx="166" cy="64" r="18" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="5"/>
+    <circle cx="48" cy="64" r="5" fill="#1A1A1A"/>
+    <circle cx="166" cy="64" r="5" fill="#1A1A1A"/>
+  </g>
+  <path d="M60 380 q20 -25 40 0 M110 350 q16 -20 32 0 M690 330 q18 -22 36 0" fill="none" stroke="#1A1A1A" stroke-width="3"/>
+</svg>

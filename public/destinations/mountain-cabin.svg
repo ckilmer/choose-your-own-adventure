@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A cabin among snowy mountains">
+  <rect width="800" height="500" fill="#F4ECD8"/>
+  <circle cx="650" cy="110" r="46" fill="none" stroke="#C05621" stroke-width="4"/>
+  <path d="M0 330 L160 150 L290 300 L410 190 L560 350 L680 230 L800 330 L800 500 L0 500 Z" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M160 150 L120 205 L145 195 L170 215 L195 195 L205 205 Z" fill="#1A1A1A"/>
+  <path d="M410 190 L375 240 L398 232 L420 250 L442 232 L455 242 Z" fill="#1A1A1A"/>
+  <path d="M680 230 L650 272 L670 265 L690 282 L710 265 L720 275 Z" fill="#1A1A1A"/>
+  <path d="M0 390 Q200 360 400 390 T800 385 L800 500 L0 500 Z" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="3"/>
+  <rect x="300" y="320" width="160" height="105" fill="#F4ECD8" stroke="#1A1A1A" stroke-width="5"/>
+  <path d="M282 322 L380 250 L478 322 Z" fill="#C05621" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="365" y="365" width="32" height="60" fill="#C05621" stroke="#1A1A1A" stroke-width="4"/>
+  <rect x="320" y="345" width="32" height="30" fill="#1A1A1A"/>
+  <rect x="410" y="345" width="32" height="30" fill="#1A1A1A"/>
+  <rect x="410" y="250" width="22" height="45" fill="#1A1A1A"/>
+  <path d="M150 420 L175 330 L200 420 Z M185 425 L215 315 L245 425 Z M520 425 L548 330 L576 425 Z M570 430 L605 305 L640 430 Z" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M80 440 h90 M620 450 h100 M240 465 h70" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+</svg>

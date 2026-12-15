@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F4ECD8"/>
+  <rect x="60" y="50" width="1080" height="530" fill="none" stroke="#1A1A1A" stroke-width="5"/>
+  <rect x="76" y="66" width="1048" height="498" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <text x="600" y="210" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="8" fill="#1A1A1A">A CHOOSE YOUR OWN ADVENTURE</text>
+  <text x="600" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="86" fill="#1A1A1A">Where Should We Go Next?</text>
+  <text x="600" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#C05621">A Christmas adventure for [Her Name]</text>
+  <text x="600" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#1A1A1A">written by [Your Name]</text>
+</svg>
