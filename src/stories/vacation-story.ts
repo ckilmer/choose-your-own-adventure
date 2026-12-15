@@ -21,12 +21,12 @@ import type { Book, Story } from './types.ts';
 export const book: Book = {
   1: {
     id: 1,
-    body: `A folded map slides out of the Christmas card and lands in your lap. It is drawn in green crayon, smells faintly of cinnamon, and has a note clipped to the corner: "Answer honestly. Pack socks. Love, Santa (probably)."
+    body: `A small book is waiting under the Christmas card. It is bound in green cloth, smells faintly of cinnamon, and has a note clipped to the cover: "Answer honestly. Pack socks. Love, Santa (probably)."
 
     There are two ways to begin, and both look suspiciously like a good idea.`,
     choices: [
-      { label: 'If you curl up by the fire and open the map on your knees,', target: 7 },
-      { label: 'If you pull on your boots and take the map out to the porch,', target: 12 },
+      { label: 'If you curl up by the fire and open the book on your knees,', target: 7 },
+      { label: 'If you pull on your boots and take the book out to the porch,', target: 12 },
     ],
   },
 
@@ -34,7 +34,7 @@ export const book: Book = {
 
   7: {
     id: 7,
-    body: `The fire pops and the map warms in your hands. The first question appears in ink that wiggles like it is trying not to laugh: what kind of air are you chasing?`,
+    body: `The fire pops and the book warms in your hands. The first question appears in ink that wiggles like it is trying not to laugh: what kind of air are you chasing?`,
     choices: [
       {
         label: 'If you picture warm sun on your shoulders and a breeze that smells like summer,',
@@ -63,7 +63,7 @@ export const book: Book = {
 
   19: {
     id: 19,
-    body: `Warm air it is. The map draws a little sun in the corner and then asks a follow-up: how warm are we talking, exactly?`,
+    body: `Warm air it is. The boy draws a little sun in the corner of the page and then asks a follow-up: how warm are we talking, exactly?`,
     choices: [
       {
         label: 'If you want real heat — the kind that makes you order something frozen,',
@@ -80,7 +80,7 @@ export const book: Book = {
 
   24: {
     id: 24,
-    body: `Crisp it is. The map sketches a leaf in the margin, looks at it, and adds a scarf. Then it asks how warm or crisp the actual air should be.`,
+    body: `Crisp it is. The boy sketches a leaf in the margin, looks at it, and adds a scarf. Then he asks how warm or crisp the actual air should be.`,
     choices: [
       {
         label: 'If you want warm enough for short sleeves and long dinners,',
@@ -97,7 +97,7 @@ export const book: Book = {
 
   31: {
     id: 31,
-    body: `Cold it is. The map adds a tiny pair of mittens to its own corner and asks you to be more specific about the cold.`,
+    body: `Cold it is. The boy adds a tiny pair of mittens to the corner of the page and asks you to be more specific about the cold.`,
     choices: [
       {
         label: 'If you want crisp mornings and sunshine by lunch,',
@@ -116,7 +116,7 @@ export const book: Book = {
 
   40: {
     id: 40,
-    body: `The weather question settles into the map like a stamp. Now the map wants to know about your plus-one — specifically, whether Hannah is coming.`,
+    body: `The weather question settles onto the page like a stamp. Now the boy wants to know about your plus-one — specifically, whether Hannah is coming.`,
     choices: [
       {
         label: 'If Hannah is absolutely coming and already has her new fleece,',
@@ -145,7 +145,7 @@ export const book: Book = {
 
   61: {
     id: 61,
-    body: `Excellent — the map makes a tiny check mark and draws a dog bowl with “Hannah” on it in the margin. Then it asks how long you plan to disappear for, with three calendars growing steadily more reckless.`,
+    body: `Excellent — the boy makes a tiny check mark and draws a dog bowl with “Hannah” on it in the margin. Then he asks how long you plan to disappear for, with three calendars growing steadily more reckless.`,
     choices: [
       {
         label: 'If you want a long weekend — just enough to feel sneaky about it,',
@@ -175,7 +175,7 @@ export const book: Book = {
 
   64: {
     id: 64,
-    body: `The map opens a little wallet, peeks inside, and quickly closes it again. It asks what kind of budget vibe we are going for — not to be nosy, just to pack accordingly.`,
+    body: `The boy opens a little wallet, peeks inside, and quickly closes it again. He asks what kind of budget vibe we are going for — not to be nosy, just to pack accordingly.`,
     choices: [
       {
         label: 'If you are happiest cozy and thrifty: a kettle, a blanket, a good window,',
@@ -209,7 +209,7 @@ export const book: Book = {
 
   74: {
     id: 74,
-    body: `Now the map wants to know how fast you want to move. It draws three tiny footprints in a row, then a fourth that stops for a snack.`,
+    body: `Now the boy wants to know how fast you want to move. He draws three tiny footprints in a row, then a fourth that stops for a snack.`,
     choices: [
       {
         label: 'If you want every day packed with things to see,',
@@ -243,7 +243,7 @@ export const book: Book = {
 
   83: {
     id: 83,
-    body: `The map takes a dramatic breath. If you could keep just one perfect moment from this trip, which one would you frame?`,
+    body: `The boy takes a dramatic breath. If you could keep just one perfect moment from this trip, which one would you frame?`,
     choices: [
       {
         label: 'If it is a sunset that makes you forget your phone exists,',
@@ -286,7 +286,7 @@ export const book: Book = {
 
   73: {
     id: 73,
-    body: `Almost there, says the map, which is clearly enjoying this. How do you want to get to the mystery place?`,
+    body: `Almost there, says the boy, who is clearly enjoying this. How do you want to get to the mystery place?`,
     choices: [
       {
         label: 'If you would rather drive, windows down and snacks within reach,',
@@ -325,7 +325,7 @@ export const book: Book = {
 
   88: {
     id: 88,
-    body: `The map checks its packing list twice. It wants to know the one non-negotiable thing you are bringing with you.`,
+    body: `The boy checks his packing list twice. He wants to know the one non-negotiable thing you are bringing with you.`,
     choices: [
       {
         label: 'If your camera is already slung around your neck,',
@@ -364,7 +364,7 @@ export const book: Book = {
 
   91: {
     id: 91,
-    body: `The map folds itself into a little arrow. One last fork in the road, and then the ink goes quiet. Which way does your heart pull?`,
+    body: `The boy folds a page corner into a little arrow. One last fork in the road, and then the ink goes quiet. Which way does your heart pull?`,
     choices: [
       { label: 'If you follow the woodsmoke curling up from the trees,', target: 108 },
       {
@@ -407,7 +407,7 @@ export const book: Book = {
     epilogueTarget: 130,
     body: `The trees open onto a cabin with a crooked chimney and a porch swing that is still swaying. Someone has left the kettle on, and there is a blanket with your name on it.
 
-    The map folds itself up, satisfied.`,
+    The boy closes the book, satisfied.`,
     destinationNote:
       'TODO: Personal note for Mountain Cabin. A cozy place to unplug, drink too much cocoa, and go on long walks with nowhere to be. Add the real cabin name and booking details here.',
   },
@@ -446,7 +446,7 @@ export const book: Book = {
     epilogueTarget: 130,
     body: `The road unspools ahead of you, dotted with diners and roadside signs. You have the playlist on and nowhere to be, and the horizon keeps saying "one more mile."
 
-    The map rides shotgun.`,
+    The boy rides shotgun.`,
     destinationNote:
       'TODO: Personal note for Road Trip. Add the real route, the first stop, or a promise to take the scenic road and split the driving fairly (mostly).',
   },
@@ -456,11 +456,11 @@ export const book: Book = {
   130: {
     id: 130,
     isEpilogue: true,
-    body: `You close the map, and it folds itself neatly back into the Christmas card. Wherever you are going, the best part is who is going with you.
+    body: `You close the book, and the boy sets it aside. Wherever we end up, I’m just glad we get to go together.
 
     Pack comfy shoes, bring a book for the journey, and leave a little room in the suitcase for a ridiculous souvenir.
 
-    TODO: Replace this epilogue with your real closing message, booking link, or packing list.`,
+    The boy looks over and smiles as you prepare for another adventure.`,
   },
 };
 

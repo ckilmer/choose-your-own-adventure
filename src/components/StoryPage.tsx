@@ -17,7 +17,10 @@ export function StoryPage({ page, pageId, selections, onChoose }: Props) {
   );
 
   return (
-    <article className="story-page page-turn" aria-label={`Page ${pageId}`}>
+    <article
+      className={`story-page page-turn${pageId === 1 ? ' first-page' : ''}`}
+      aria-label={`Page ${pageId}`}
+    >
       <div className="page-body">
         {paragraphs.map((paragraph, index) => (
           <p key={index}>{paragraph.trim()}</p>

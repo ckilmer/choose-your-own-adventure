@@ -165,7 +165,7 @@ img {
   white-space: pre-line;
 }
 
-.page-body p:first-child::first-letter {
+.story-page.first-page .page-body p:first-child::first-letter {
   font-family: var(--display);
   font-size: 1.15em;
   line-height: 1;
@@ -358,7 +358,13 @@ img {
   list-style: none;
   margin: 1.625rem 0 0;
   padding: 0;
-  border-bottom: 0.0625rem solid var(--ink-line);
+  border-top: 0.0625rem solid var(--ink-line);
+}
+
+.choice-list li {
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 .choice-row {
@@ -370,7 +376,6 @@ img {
   min-height: 4rem;
   padding: 1rem 0.25rem 1rem;
   border: 0;
-  border-top: 0.0625rem solid var(--ink-line);
   border-radius: 0;
   background: transparent;
   text-align: left;
