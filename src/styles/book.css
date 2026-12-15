@@ -412,10 +412,11 @@ img {
 
 .ending-destination {
   margin: 0 0 0.625rem;
-  font-family: var(--display);
-  font-weight: 400;
+  font-family: var(--cover-title);
+  font-weight: 700;
   font-size: clamp(2rem, 8vw, 2.8rem);
-  line-height: 1.1;
+  line-height: 1.05;
+  letter-spacing: 0.005em;
   color: var(--accent);
 }
 
@@ -464,10 +465,17 @@ img {
 
 .ending-image {
   width: 100%;
-  aspect-ratio: 16 / 10;
   object-fit: cover;
   border: 0.0625rem solid var(--ink-line);
   background-color: #e9dfc6;
+}
+
+.ending-image-landscape {
+  aspect-ratio: 4 / 3;
+}
+
+.ending-image-portrait {
+  aspect-ratio: 3 / 4;
 }
 
 .ending-note {

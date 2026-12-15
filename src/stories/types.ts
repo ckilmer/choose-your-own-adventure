@@ -30,6 +30,8 @@ export type Page = {
   destination?: string;
   destinationNote?: string;
   image?: string;
+  /** Which 4:3 or 3:4 frame to fit the ending photo into (defaults to landscape). */
+  imageOrientation?: 'landscape' | 'portrait';
   /** Ending pages only: page to open via the "One more thing..." button. */
   epilogueTarget?: PageId;
   /** A closing page reached from an ending, not itself an ending. */

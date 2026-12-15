@@ -21,12 +21,12 @@ import type { Book, Story } from './types.ts';
 export const book: Book = {
   1: {
     id: 1,
-    body: `A small book is waiting under the Christmas card. It is bound in green cloth, smells faintly of cinnamon, and has a note clipped to the cover: "Answer honestly. Pack socks. Love, Santa (probably)."
+    body: `You wake up somewhere you do not recognize, with the boy already sitting up beside you. He looks around at the unfamiliar place, then back at you. "Okay," he says. "Where do you think we are?"
 
-    There are two ways to begin, and both look suspiciously like a good idea.`,
+    There are two ways to get your bearings.`,
     choices: [
-      { label: 'If you curl up by the fire and open the book on your knees,', target: 7 },
-      { label: 'If you pull on your boots and take the book out to the porch,', target: 12 },
+      { label: 'If you sit up slowly and take in the whole strange place,', target: 7 },
+      { label: 'If you push open the curtains and look outside,', target: 12 },
     ],
   },
 
@@ -34,7 +34,7 @@ export const book: Book = {
 
   7: {
     id: 7,
-    body: `The fire pops and the book warms in your hands. The first question appears in ink that wiggles like it is trying not to laugh: what kind of air are you chasing?`,
+    body: `The boy is already at the window, squinting at the light outside. "First things first," he says. "What kind of air do you think we're in?"`,
     choices: [
       {
         label: 'If you picture warm sun on your shoulders and a breeze that smells like summer,',
@@ -63,7 +63,7 @@ export const book: Book = {
 
   19: {
     id: 19,
-    body: `Warm air it is. The boy draws a little sun in the corner of the page and then asks a follow-up: how warm are we talking, exactly?`,
+    body: `You step outside and warmth settles on your shoulders. The boy watches you for a second, then asks, "How warm is it where we've woken up?"`,
     choices: [
       {
         label: 'If you want real heat — the kind that makes you order something frozen,',
@@ -80,7 +80,7 @@ export const book: Book = {
 
   24: {
     id: 24,
-    body: `Crisp it is. The boy sketches a leaf in the margin, looks at it, and adds a scarf. Then he asks how warm or crisp the actual air should be.`,
+    body: `The air has a bite to it, and the boy pulls his sleeves down over his hands. "How warm — or crisp — is it here?" he asks.`,
     choices: [
       {
         label: 'If you want warm enough for short sleeves and long dinners,',
@@ -97,7 +97,7 @@ export const book: Book = {
 
   31: {
     id: 31,
-    body: `Cold it is. The boy adds a tiny pair of mittens to the corner of the page and asks you to be more specific about the cold.`,
+    body: `You can see your breath in little clouds. The boy grins and wraps his coat tighter. "How cold do you think it is?"`,
     choices: [
       {
         label: 'If you want crisp mornings and sunshine by lunch,',
@@ -116,7 +116,7 @@ export const book: Book = {
 
   40: {
     id: 40,
-    body: `The weather question settles onto the page like a stamp. Now the boy wants to know about your plus-one — specifically, whether Hannah is coming.`,
+    body: `Somewhere past the edge of where you woke up, a path splits in two under the sky. The boy looks around, then back at you. "Is Hannah here with us, or did she stay home?"`,
     choices: [
       {
         label: 'If Hannah is absolutely coming and already has her new fleece,',
@@ -145,7 +145,7 @@ export const book: Book = {
 
   61: {
     id: 61,
-    body: `Excellent — the boy makes a tiny check mark and draws a dog bowl with “Hannah” on it in the margin. Then he asks how long you plan to disappear for, with three calendars growing steadily more reckless.`,
+    body: `You both walk a little further into the view, trying to get your bearings. The boy looks thoughtful, then asks, "How long are we staying here?"`,
     choices: [
       {
         label: 'If you want a long weekend — just enough to feel sneaky about it,',
@@ -175,7 +175,7 @@ export const book: Book = {
 
   64: {
     id: 64,
-    body: `The boy opens a little wallet, peeks inside, and quickly closes it again. He asks what kind of budget vibe we are going for — not to be nosy, just to pack accordingly.`,
+    body: `You pass a little shop window with the prices rubbed away. The boy checks his pockets, then asks, "What's the budget vibe for this trip?"`,
     choices: [
       {
         label: 'If you are happiest cozy and thrifty: a kettle, a blanket, a good window,',
@@ -209,7 +209,7 @@ export const book: Book = {
 
   74: {
     id: 74,
-    body: `Now the boy wants to know how fast you want to move. He draws three tiny footprints in a row, then a fourth that stops for a snack.`,
+    body: `The two of you pause under a sky that does not look quite like home. "How fast do you want to move while we're here?" the boy asks, drawing three tiny footprints in the dust with his shoe.`,
     choices: [
       {
         label: 'If you want every day packed with things to see,',
@@ -243,7 +243,7 @@ export const book: Book = {
 
   83: {
     id: 83,
-    body: `The boy takes a dramatic breath. If you could keep just one perfect moment from this trip, which one would you frame?`,
+    body: `The boy turns to you, and for a second the whole strange place seems to hold its breath. "If you could keep just one perfect moment from this trip," he asks, "which one would you frame?"`,
     choices: [
       {
         label: 'If it is a sunset that makes you forget your phone exists,',
@@ -286,20 +286,20 @@ export const book: Book = {
 
   73: {
     id: 73,
-    body: `Almost there, says the boy, who is clearly enjoying this. How do you want to get to the mystery place?`,
+    body: `The boy glances back the way you came, then at you. "How did we get here?" he asks.`,
     choices: [
       {
-        label: 'If you would rather drive, windows down and snacks within reach,',
+        label: 'If you drove, windows down and snacks within reach,',
         target: 88,
         answer: { key: 'transport', label: 'Transport', value: 'Driving' },
       },
       {
-        label: 'If you would rather fly and watch clouds out of a tiny window,',
+        label: 'If you flew and watched clouds out of a tiny window,',
         target: 89,
         answer: { key: 'transport', label: 'Transport', value: 'Flying' },
       },
       {
-        label: 'If you would rather take the train and hear the rails click along,',
+        label: 'If you took the train and heard the rails click along,',
         target: 90,
         answer: { key: 'transport', label: 'Transport', value: 'Train' },
       },
@@ -325,7 +325,7 @@ export const book: Book = {
 
   88: {
     id: 88,
-    body: `The boy checks his packing list twice. He wants to know the one non-negotiable thing you are bringing with you.`,
+    body: `The boy checks his pockets like he is making an invisible packing list — he brought sunscreen this time. "What did you bring?"`,
     choices: [
       {
         label: 'If your camera is already slung around your neck,',
@@ -343,7 +343,7 @@ export const book: Book = {
         answer: { key: 'must-bring', label: 'Must-bring item', value: 'Fancy snacks' },
       },
       {
-        label: 'If Hannah’s favorite toy is coming along for luck,',
+        label: 'If Hannah’s favorite toy is tucked in your bag for luck,',
         target: 101,
         answer: { key: 'must-bring', label: 'Must-bring item', value: 'Hannah’s toy' },
       },
@@ -364,7 +364,7 @@ export const book: Book = {
 
   91: {
     id: 91,
-    body: `The boy folds a page corner into a little arrow. One last fork in the road, and then the ink goes quiet. Which way does your heart pull?`,
+    body: `You both stop at the edge of the view, where the road splits one last time. The boy turns to you. "Last question," he says. "Which way does your heart pull?"`,
     choices: [
       { label: 'If you follow the woodsmoke curling up from the trees,', target: 108 },
       {
@@ -404,10 +404,11 @@ export const book: Book = {
     isEnding: true,
     destination: 'Mountain Cabin',
     image: 'destinations/moutains.jpg',
+    imageOrientation: 'landscape',
     epilogueTarget: 130,
     body: `The trees open onto a cabin with a crooked chimney and a porch swing that is still swaying. Someone has left the kettle on, and there is a blanket with your name on it.
 
-    The boy closes the book, satisfied.`,
+    The boy lets out a breath beside you and smiles. You both found it.`,
     destinationNote:
       'TODO: Personal note for Mountain Cabin. A cozy place to unplug, drink too much cocoa, and go on long walks with nowhere to be. Add the real cabin name and booking details here.',
   },
@@ -417,10 +418,11 @@ export const book: Book = {
     isEnding: true,
     destination: 'Beach Resort',
     image: 'destinations/beach.jpg',
+    imageOrientation: 'portrait',
     epilogueTarget: 130,
-    body: `The boardwalk gives way to pale sand and water that looks like a postcard someone dropped. An umbrella is waiting, and nobody is going to ask you to do anything.
+    body: `The boardwalk gives way to pale sand and water that looks like a postcard someone dropped. An umbrella is waiting, and nobody asks you to do anything.
 
-    You feel your shoulders drop two whole inches.`,
+    You feel your shoulders drop two whole inches. The boy is grinning beside you.`,
     destinationNote:
       'TODO: Personal note for Beach Resort. Add the real resort or beach town here, plus something sweet about warm sand, long dinners, and doing absolutely no work.',
   },
@@ -430,10 +432,11 @@ export const book: Book = {
     isEnding: true,
     destination: 'Big City',
     image: 'destinations/city.jpg',
+    imageOrientation: 'landscape',
     epilogueTarget: 130,
     body: `The street spills out into a whirl of lights, music, and tiny tables with candles. You order something you cannot pronounce, and it is the best decision of the trip.
 
-    Somewhere a rooftop is glowing just for you.`,
+    Somewhere a rooftop is glowing just for you. The boy raises his glass.`,
     destinationNote:
       'TODO: Personal note for Big City. Name the real city and add the things you want to do there: late dinners, a show, a museum, or simply walking around until you get lost.',
   },
@@ -443,8 +446,9 @@ export const book: Book = {
     isEnding: true,
     destination: 'Road Trip',
     image: 'destinations/road-trip.jpg',
+    imageOrientation: 'portrait',
     epilogueTarget: 130,
-    body: `The road unspools ahead of you, dotted with diners and roadside signs. You have the playlist on and nowhere to be, and the horizon keeps saying "one more mile."
+    body: `The road unspools ahead of you, dotted with diners and roadside signs. The playlist is on, you have made sure the Mini is out of eco mode, and there is nowhere to be. The horizon keeps saying "one more mile."
 
     The boy rides shotgun.`,
     destinationNote:
@@ -456,9 +460,9 @@ export const book: Book = {
   130: {
     id: 130,
     isEpilogue: true,
-    body: `You close the book, and the boy sets it aside. Wherever we end up, I’m just glad we get to go together.
+    body: `You both stay a little longer, taking in the view. Wherever we are, I’m just glad we get to be here together.
 
-    Pack comfy shoes, bring a book for the journey, and leave a little room in the suitcase for a ridiculous souvenir.
+    You have comfy shoes, a book for the journey, and a little room in the suitcase for a ridiculous souvenir.
 
     The boy looks over and smiles as you prepare for another adventure.`,
   },

@@ -40,7 +40,7 @@ export function EndingPage({ page, pageId, story, selections, onStartOver, onTur
           <img
             src={imageSrc}
             alt={`Illustration of ${page.destination}`}
-            className="ending-image"
+            className={`ending-image ending-image-${page.imageOrientation ?? 'landscape'}`}
             loading="lazy"
           />
         </figure>
