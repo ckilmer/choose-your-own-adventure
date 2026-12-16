@@ -11,7 +11,7 @@ export function EpiloguePage({ page, pageId, onStartOver }: Props) {
   const paragraphs = page.body.split(/\n\s*\n/);
 
   return (
-    <article className="epilogue-page page-turn" aria-label={`Page ${pageId}`}>
+    <article className="epilogue-page" aria-label={`Page ${pageId}`}>
       <p className="ending-kicker">One more thing&hellip;</p>
       <div className="page-body">
         {paragraphs.map((paragraph, index) => (

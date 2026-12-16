@@ -18,7 +18,7 @@ export function StoryPage({ page, pageId, selections, onChoose }: Props) {
 
   return (
     <article
-      className={`story-page page-turn${pageId === 1 ? ' first-page' : ''}`}
+      className={`story-page${pageId === 1 ? ' first-page' : ''}`}
       aria-label={`Page ${pageId}`}
     >
       <div className="page-body">

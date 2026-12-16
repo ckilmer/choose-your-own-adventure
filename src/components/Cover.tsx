@@ -14,7 +14,7 @@ export function Cover({ story, onOpen }: Props) {
     : undefined;
 
   return (
-    <article className="cover page-turn" aria-label="Cover">
+    <article className="cover" aria-label="Cover">
       <div className="cover-book">
         <header className="cover-header">{cover.kicker}</header>
 

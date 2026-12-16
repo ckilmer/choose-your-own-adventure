@@ -30,7 +30,7 @@ export function EndingPage({ page, pageId, story, selections, onStartOver, onTur
   const epilogueButtonLabel = story.epilogueButtonLabel ?? 'One more thing...';
 
   return (
-    <article className="ending-page page-turn" aria-label={`Page ${pageId}`}>
+    <article className="ending-page" aria-label={`Page ${pageId}`}>
       <p className="ending-kicker">{story.endingKicker ?? 'Your adventure leads to…'}</p>
       <h2 className="ending-destination">{page.destination}</h2>
       {lead && <p className="ending-lead">{lead}</p>}

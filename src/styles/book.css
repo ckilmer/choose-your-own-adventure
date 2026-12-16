@@ -85,7 +85,7 @@ img {
   display: block;
 }
 
-/* ---------- Shell & page ---------- */
+/* ---------- Shell & flipbook ---------- */
 
 .app-shell {
   min-height: 100vh;
@@ -98,21 +98,34 @@ img {
   padding-left: env(safe-area-inset-left);
 }
 
-.book {
-  position: relative;
+.book-stage {
   width: 100%;
-  max-width: 40rem;
-  min-height: 100vh;
-  min-height: 100dvh;
+  max-width: 35rem;
   display: flex;
   flex-direction: column;
+  align-items: center;
+}
+
+.book-flip {
+  width: 100%;
   background-color: var(--paper);
+}
+
+.flip-page {
+  background-color: var(--paper);
+  overflow: hidden;
+}
+
+.flip-page-scroll {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
   padding: 2.125rem 1.5rem 1.625rem;
   padding-left: max(1.5rem, env(safe-area-inset-left));
   padding-right: max(1.5rem, env(safe-area-inset-right));
 }
 
-.book.book-cover {
+.flip-page-cover .flip-page-scroll {
   padding-top: 1rem;
 }
 
@@ -126,13 +139,14 @@ img {
     padding-bottom: 1.75rem;
   }
 
-  .book {
-    min-height: calc(100vh - 3.5rem);
-    min-height: calc(100dvh - 3.5rem);
+  .book-flip {
     border: 0.0625rem solid var(--ink-line);
     box-shadow:
       0 0.0625rem 0 rgba(26, 26, 26, 0.12),
       0 0.75rem 2.125rem rgba(26, 26, 26, 0.16);
+  }
+
+  .flip-page-scroll {
     padding: 2.875rem 3.25rem 2.125rem;
   }
 
@@ -180,29 +194,6 @@ img {
   letter-spacing: 0.08em;
   color: var(--ink-soft);
   font-variant-numeric: oldstyle-nums;
-}
-
-/* ---------- Page-turn transition ---------- */
-
-.page-turn {
-  animation: page-turn 250ms ease-out both;
-}
-
-@keyframes page-turn {
-  from {
-    opacity: 0;
-    transform: translateX(1.125rem);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .page-turn {
-    animation: none;
-  }
 }
 
 /* ---------- Cover ---------- */
